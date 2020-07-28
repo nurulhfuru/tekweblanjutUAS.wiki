@@ -1,4 +1,4 @@
-Langkah-langkah adalah sebagai berikut :
+Langkah-langkah membuat CRUD Angular dengan RestApi adalah sebagai berikut :
 1.  Buka cmd kemudian masukkan perintah ****ng new namaproject**** yang diinginkan. Disini saya memberi nama project saya ****tekweblanjutuass****
 
     ![1 buat projedt baru](https://user-images.githubusercontent.com/62320918/88688754-a7169100-d134-11ea-843c-09bf6b53e35f.JPG)
